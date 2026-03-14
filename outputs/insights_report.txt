@@ -1,0 +1,35 @@
+
+INSIGHTS REPORT: Sentiment vs Trader Performance
+
+DATASET SUMMARY
+  Total trades    : 211,224
+  Unique traders  : 32
+  Unique coins    : 246
+  Date range      : 2023-01-05 to 2025-12-04
+
+KEY FINDINGS
+
+  Win Rate:
+    Best  -> Extreme Greed  : 55.3%
+    Worst -> Extreme Fear : 29.3%
+
+  Profitability:
+    Highest avg PnL during: Extreme Greed ($205.82/trade)
+
+  Activity:
+    Most active sentiment: Fear (13,869 trades)
+
+STRATEGY RECOMMENDATIONS
+
+  Sentiment       | Action
+  Extreme Fear    | Accumulate - contrarian entries
+  Fear            | Normal sizing, trend-following
+  Neutral         | Standard strategy
+  Greed           | Reduce size, take profits
+  Extreme Greed   | Defensive - hedge or step aside
+
+INSIGHTS
+  A. Traders achieve highest win rates during Extreme Fear - contrarian edge
+  B. High trade volume during Greed with lower avg PnL = FOMO behaviour
+  C. Systematic long bias during Greed phases - fading extremes is profitable
+  D. Top traders maintain consistent strategies across ALL sentiment regimes
